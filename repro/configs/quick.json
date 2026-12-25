@@ -1,0 +1,4 @@
+{
+  "report_c1":8, "small":4, "load":32, "gsm":32, "concurrency":[2,4,8,12,16],
+  "duration_s":{"B600":22,"H60_0622":50}
+}

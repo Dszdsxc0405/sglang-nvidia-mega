@@ -1,0 +1,23 @@
+{
+  "mega": {
+    "url": "https://github.com/Dszdsxc0405/sglang-nvidia-mega.git",
+    "sha": "b61745efcd99cbe9f5d350a2e07a926dfff0a33b",
+    "archive_sha256": "d2459192300dcca623914d10faf4f5dad4aa04ba62c8328f58b788b3493c6888",
+    "upstream_url": "https://github.com/sgl-project/sgl-nvidia-mega"
+  },
+  "sgl": {
+    "url": "https://github.com/sgl-project/sglang",
+    "sha": "c10e0e17735f7981c7cc46891eed6908b7701e58",
+    "file_sha256": "5575d5f24b151021d640b2b435cf0179a8b1e64962eb61315f34e8a8c805a26d",
+    "archive_sha256": "8c7d2849cb742c0b6b574a0bc9ab82d79fb6376a05c0bf8e10492b64204f1b74"
+  },
+  "gsm": {
+    "url": "https://github.com/openai/grade-school-math",
+    "sha": "3101c7d5072418e28b9008a6636bde82a006892c",
+    "file_sha256": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14"
+  },
+  "pr35": "https://github.com/sgl-project/sgl-nvidia-mega/pull/35",
+  "h100": {
+    "sha": "7983a374f6e3b9459d23402e8e4f134472c05fb5"
+  }
+}

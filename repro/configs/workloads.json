@@ -1,0 +1,6 @@
+{
+  "seed": 42, "report_count": 100, "report_input": 1024, "output": 128,
+  "small_lengths": [1024,2048,4096,8192], "small_per_length": 10,
+  "gsm_count": 200, "shots": 8, "gsm_output": 512, "time_scale": 1,
+  "context": 131072, "trace": {"B600":"trace.json","H60_0622":"replay.jsonl"}
+}

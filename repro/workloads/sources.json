@@ -1,0 +1,107 @@
+[
+  {
+    "path": "B600/trace.json",
+    "source": "/team/xbx/old30830_backup/root/Mega-Kernel/projects/vllm-mpk-tp2/runs/parallel-service-20261217T2012Z/graph/trace.json",
+    "sha256": "7da525ca36d085ec2108e1f0102d406a1850e8b249ff50303b053958b572aae0"
+  },
+  {
+    "path": "B600/workload.csv",
+    "source": "/team/xbx/old30830_backup/root/Mega-Kernel/projects/vllm-mpk-tp2/runs/parallel-service-20261217T2012Z/workload.csv",
+    "sha256": "c11c70c004e08c10ad4d524067e2ed558f9fa3b8137a468146b5005a578683cb"
+  },
+  {
+    "path": "B600/slice600.py",
+    "source": "/team/xbx/old30830_backup/root/Mega-Kernel/scripts/agent_tp2_hybrid_600/slice600.py",
+    "sha256": "cb290a6ddd537ae5e9e16fbd2503f24f15cc12c6e2890ae65773579c93897da3"
+  },
+  {
+    "path": "B600/policy.py",
+    "source": "/team/xbx/old30830_backup/root/Mega-Kernel/scripts/agent_tp2_hybrid_600/policy.py",
+    "sha256": "731f31f08a8ba345d549dc14700bad7ec25e6782002165bcd826d44595637361"
+  },
+  {
+    "path": "B600/traces/B.csv",
+    "source": "/team/xbx/old30830_backup/root/Mega-Kernel/scripts/agent_tp2_hybrid_600/traces/B.csv",
+    "sha256": "87a60b3969d31aad40eb78261d537e77a447fe8c52e862ffa28051f171bcb890"
+  },
+  {
+    "path": "B600/traces/NOTICE.txt",
+    "source": "/team/xbx/old30830_backup/root/Mega-Kernel/scripts/agent_tp2_hybrid_600/traces/NOTICE.txt",
+    "sha256": "48d3710238bdee4bf7acdc21b3b6c430db3fe75197f616208dd437c2a8dc939a"
+  },
+  {
+    "path": "reference/pilot600.py",
+    "source": "/team/xbx/old30830_backup/root/Mega-Kernel/projects/vllm-mpk-tp2/runs/parallel-service-20261217T2012Z/pilot600.py",
+    "sha256": "647e2d051abe455b0ccce91ee899279bb2d154eb1c8504536724f111418b351b"
+  },
+  {
+    "path": "reference/README_600_original.md",
+    "source": "/team/xbx/old30830_backup/root/Mega-Kernel/projects/vllm-mpk-tp2/runs/parallel-service-20261217T2012Z/README.md",
+    "sha256": "bae5082fc11add5786a3db61ca37a3c4341e428dfe644a816aab0fa04f0e8fd3"
+  },
+  {
+    "path": "reference/prepare_v6.py",
+    "source": "/team/xbx/old30830_backup/root/Mega-Kernel/projects/vllm-mpk-tp2/runs/qwen8b-v6-agent-hb-20261220T1038Z/prepare.py",
+    "sha256": "9c20d62dfb310c971c8e6249646f11d1901fe0fa4eceb6590555fa6a7bf43c6f"
+  },
+  {
+    "path": "reference/token_trace.py",
+    "source": "/team/xbx/old30830_backup/root/Mega-Kernel/projects/vllm-mpk-tp2/adapter-decode-v6/mpk_vllm/trace.py",
+    "sha256": "5640c754437a9954cd605bf4a34366d0a9916a940f0709b9d58bc6675952490d"
+  },
+  {
+    "path": "H60_0622/replay.jsonl",
+    "source": "/team/xbx/old30830_backup/root/Mega-Kernel/projects/vllm-mpk-tp2/runs/qwen8b-v6-agent-hb-20261220T1038Z/H60_0622/replay.jsonl",
+    "sha256": "6a3b1e118fd1fc7a2a6af0d5b2f397146c194ca73bc16a372a3d3210f581923b"
+  },
+  {
+    "path": "H60_0622/summary.json",
+    "source": "/team/xbx/old30830_backup/root/Mega-Kernel/projects/vllm-mpk-tp2/runs/qwen8b-v6-agent-hb-20261220T1038Z/H60_0622/summary.json",
+    "sha256": "61c2201e946930cae24af0e1540430de52718ea89e0bd87924c0c7c8f423d61f"
+  },
+  {
+    "path": "H60_0622/source_requests.csv",
+    "source": "/team/xbx/old30830_backup/root/Mega-Kernel/projects/vllm-mpk-tp2/runs/qwen8b-v6-agent-hb-20261220T1038Z/H60_0622/source_requests.csv",
+    "sha256": "4c118a63934e649e86be223675792a3f5eb0fea571b0bb555069c954c915548d"
+  },
+  {
+    "path": "H60_0622/calls.csv",
+    "source": "/team/xbx/old30830_backup/root/Mega-Kernel/projects/vllm-mpk-tp2/runs/qwen8b-v6-agent-hb-20261220T1038Z/H60_0622/calls.csv",
+    "sha256": "b0c3cf405f971eb104b6f600f70f9ab144f44f89fa846f0d789043c60fa9d537"
+  },
+  {
+    "path": "H60_0622/sessions.csv",
+    "source": "/team/xbx/old30830_backup/root/Mega-Kernel/projects/vllm-mpk-tp2/runs/qwen8b-v6-agent-hb-20261220T1038Z/H60_0622/sessions.csv",
+    "sha256": "1232ec3967654383c3d2d4b2fab86465f526b9faf0b580a6d1bb2c36a46132d5"
+  },
+  {
+    "path": "H60_0622/intervals.csv",
+    "source": "/team/xbx/old30830_backup/root/Mega-Kernel/projects/vllm-mpk-tp2/runs/qwen8b-v6-agent-hb-20261220T1038Z/H60_0622/intervals.csv",
+    "sha256": "6e289d20bd8153f32f0ee00727b194bcf22f747bc3922c1aae6c0d34c2859670"
+  },
+  {
+    "path": "H60_0622/demand.csv",
+    "source": "/team/xbx/old30830_backup/root/Mega-Kernel/projects/vllm-mpk-tp2/runs/qwen8b-v6-agent-hb-20261220T1038Z/H60_0622/demand.csv",
+    "sha256": "98612113dd19864d6a6b205c17d472d33cae9be64e166616841f9ff25e2058d0"
+  },
+  {
+    "path": "H60_0622/next_arrivals.csv",
+    "source": "/team/xbx/old30830_backup/root/Mega-Kernel/projects/vllm-mpk-tp2/runs/qwen8b-v6-agent-hb-20261220T1038Z/H60_0622/next_arrivals.csv",
+    "sha256": "52ff659f3f6086ccb4f001e5650581f57adb0ee565fe1c923370d5822f94597e"
+  },
+  {
+    "path": "H60_0622/replay1h.py",
+    "source": "/team/xbx/old30830_backup/root/Mega-Kernel/projects/vllm-mpk-tp2/runs/qwen8b-v6-agent-hb-20261220T1038Z/H60_0622/replay1h.py",
+    "sha256": "279f4be87577782b8af41826360b856c9668a05700f44d7885a1315275811c77"
+  },
+  {
+    "path": "H60_0622/meter7200.py",
+    "source": "/team/xbx/old30830_backup/root/Mega-Kernel/projects/vllm-mpk-tp2/runs/qwen8b-v6-agent-hb-20261220T1038Z/H60_0622/meter7200.py",
+    "sha256": "ce481381fe437d5f311468ffcd1a7e88d6658437a7b75bc577944b59c34ea62a"
+  },
+  {
+    "path": "H60_0622/input-hash.json",
+    "source": "/team/xbx/old30830_backup/root/Mega-Kernel/projects/vllm-mpk-tp2/runs/qwen8b-v6-agent-hb-20261220T1038Z/H60_0622/input-hash.json",
+    "sha256": "90fe242d62bb0c8b7c1bb3ced115fc7230a108e19385ffc15da1028487a8c51c"
+  }
+]
