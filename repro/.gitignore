@@ -1,0 +1,7 @@
+/results/
+/configs/local.env
+/configs/h100.local.env
+*.pyc
+*.partial
+*.tmp
+__pycache__/
